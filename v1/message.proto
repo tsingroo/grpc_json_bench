@@ -1,0 +1,8 @@
+syntax = "proto3";
+package grpcv1;
+option go_package = "github.com/tsingroo/grpc_json_bench/v1/grpcv1;grpcv1";
+
+
+message PongResponse {
+  string pong = 1;
+}
