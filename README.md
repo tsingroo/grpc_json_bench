@@ -15,3 +15,5 @@
 - 3. 执行`protoc --go-grpc_out=./grpcv1/ --go-grpc_opt=paths=source_relative --go_out=./grpcv1/ --go_opt=paths=source_relative ./*.proto`
 
 
+#### ghz命令
+- `ghz --proto=./protos/service.proto --call=grpcv1.BenchService.Ping -d '{}'  -c 100 --duration=60s --insecure localhost:8080`
