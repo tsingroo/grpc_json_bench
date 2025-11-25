@@ -16,4 +16,4 @@
 
 
 #### ghz命令
-- `ghz --proto=./protos/service.proto --call=grpcv1.BenchService.Ping -d '{}'  -c 100 --duration=60s --insecure localhost:8080`
+- `ghz --proto=./protos/service.proto --call=grpcv1.BenchService.Ping -d '{}'  -c 100  --duration=60s --insecure ${intra_dc_ip}$:8080`
