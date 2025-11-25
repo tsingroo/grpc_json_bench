@@ -8,6 +8,7 @@
 - http使用wrk测试
 - gRpc使用ghz测试
 - 都不向标准输出和标准错误输出打印日志
+- 可能是ghz的性能不太好，同机房ghz使用16核的时候才能将2核的grpc服务端的Cpu压到满载
 
 #### 基于proto文件生成go文件
 - 1. 安装`protoc`、`protoc-gen-go`、`proto-gen-go-grpc`
